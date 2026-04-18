@@ -20,3 +20,5 @@ This platform provides a seamless shopping experience with:
 **Name:** Lomash Srivastava
 **Portfolio:** [https://lomash.netlify.app/](https://lomash.netlify.app/)
 **Email:** [lomashgroups@gmail.com](mailto:lomashgroups@gmail.com)
+
+Designed And Developed By Lomash Srivastava
